@@ -93,6 +93,7 @@ if __name__ == "__main__":
     results = {"valid": [], "invalid": []}
     
     for _ in range(MAX_ATTEMPT):
+        print("[+] Starting innocent Operation.")
         username = f"{secrets.randbelow(1000000):06d}"
         if username in tried_codes:
             continue
@@ -104,7 +105,6 @@ if __name__ == "__main__":
         #password = username
         
         try:
-            print("[+] Starting innocent Operation.")
             is_valid = check_credentials(session, username, password)
             if is_valid:
                 print(f"[+] VALID: {username}")
@@ -119,6 +119,8 @@ if __name__ == "__main__":
             print(f"[!] ERROR testing {username}: {e}")
         except KeyboardInterrupt:
             print(f"[+] User Exited!")
+            break
+            
         finally:
             # save invalid codes so that it skip tried codes
             with open("invalid_codes.txt", "w", encoding="utf-8") as f:
