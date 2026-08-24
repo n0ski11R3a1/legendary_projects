@@ -91,9 +91,8 @@ if __name__ == "__main__":
     })
 
     results = {"valid": [], "invalid": []}
-    
+    print("[+] Starting innocent Operation")
     for _ in range(MAX_ATTEMPT):
-        print("[+] Starting innocent Operation.")
         username = f"{secrets.randbelow(1000000):06d}"
         if username in tried_codes:
             continue
