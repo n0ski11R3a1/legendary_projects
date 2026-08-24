@@ -1,1 +1,3 @@
 *.pyc
+valid_codes.txt
+invalid_codes.txt
