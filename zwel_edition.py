@@ -122,7 +122,7 @@ if __name__ == "__main__":
             
         finally:
             # save invalid codes so that it skip tried codes
-            with open("invalid_codes.txt", "w", encoding="utf-8") as f:
+            with open("invalid_codes.txt", "a", encoding="utf-8") as f:
                 for code in results["invalid"]:
                     f.write(f"{code}\n")
                     
