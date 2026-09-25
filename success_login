@@ -1,0 +1,60 @@
+POST /login HTTP/1.1
+Host: hein2.net
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 72
+Origin: http://hein2.net
+Connection: keep-alive
+Referer: http://hein2.net/login
+Cookie: loginID=1950632238
+Upgrade-Insecure-Requests: 1
+Priority: u=0, i
+
+username=Ezvxp&password=17b7556782817dd07a6a8d785aac5bd2&dst=&popup=true
+
+HTTP/1.1 200 OK
+Cache-Control: no-cache
+Connection: Keep-Alive
+Content-Length: 934
+Content-Type: text/html
+Date: Mon, 24 Aug 2026 18:14:45 GMT
+Expires: Tue, 24 Aug 2027 18:14:45 GMT
+Last-Modified: Mon, 24 Aug 2026 18:14:45 GMT
+Set-Cookie: loginID=2850046058; expires=Thu, 27-Aug-2026 18:14:45 GMT; path=/login
+X-Frame-Options: sameorigin
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="refresh" content="2; url=http://hein2.net/status">
+    <meta http-equiv="pragma" content="no-cache">
+    <meta http-equiv="expires" content="-1">
+    <title>Internet hotspot - Redirect</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        function startClock() {
+            
+        location.href = unescape('http%3A%2F%2Fhein2.net%2Fstatus');
+        }
+
+    </script> 
+</head>
+
+<body onLoad="startClock()">
+    <div class="ie-fixMinHeight">
+        <div class="main">
+            <div class="wrap">
+                <h1>You are logged in</h1>
+                <p class="info">If nothing happens, click <a href="http://hein2.net/status">here</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
