@@ -8,7 +8,7 @@ from bs4 import BeautifulSoup
 TARGET_DOMAIN = "http://mgz.net/"
 TARGET_URL = f"{TARGET_DOMAIN}/login"
 LOGOUT_URL = f"{TARGET_DOMAIN}/logout"
-MAX_ATTEMPT = 500
+MAX_ATTEMPT = 9999
 TRIED_FILE = "invalid_codes.txt"
 
 def load_tried_codes(file_path=TRIED_FILE):
@@ -94,12 +94,12 @@ if __name__ == "__main__":
     results = {"valid": [], "invalid": []}
     print("[+] Starting innocent Operation")
     for _ in range(MAX_ATTEMPT):
-        username = f"{secrets.randbelow(1000000):06d}"
+        username = f"{secrets.randbelow(10000):04d}"
         if username in tried_codes:
             continue
         #username = "463628"
         # password is blank for kyaw copier only
-        password = ""
+        #password = ""
         
         # password is the same as username
         password = username
