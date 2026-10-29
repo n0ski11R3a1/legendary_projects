@@ -1,0 +1,8 @@
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.30.194  c4:b2:5b:2f:0e:d0      1      60  Ruijie Networks Co.,LTD
+ 192.168.30.143  f0:74:8d:6a:64:23      1      60  Ruijie Networks Co.,LTD
+ 192.168.30.76   c6:04:a8:00:24:f3      1      60  Unknown vendor
+
+-- Active scan completed, 3 Hosts found.
